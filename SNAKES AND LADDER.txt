@@ -1,0 +1,50 @@
+Project: Snakes and Ladders - A C Programming Game
+Course: Data Structures
+Institution: Banasthali Vidyapith, Department of Computer Science
+
+1. Project Overview
+This project is a command-line implementation of the classic board game, Snakes and Ladders, developed as part of our coursework in Data Structures. The primary objective of this project was to apply fundamental programming concepts learned in class to create an interactive and functional game. It demonstrates our understanding of C programming, control structures, and the use of arrays to manage game state and player data.​
+
+The game is designed to be a simple yet engaging experience for 2 to 4 players, faithfully recreating the rules of the traditional game on a 100-square board.​
+
+2. Features
+Dynamic Player Support: The game supports 2 to 4 players, with names entered at the start of the game.​
+
+Interactive Gameplay: Players advance their positions by pressing the ENTER key to simulate a dice roll.
+
+Snakes and Ladders: The game board features multiple snakes and ladders at fixed positions. Landing on a snake will move the player down the board, while landing on a ladder will allow them to climb up.​
+
+Winning and Replay: The first player to land exactly on square 100 wins the game. After a winner is declared, the game offers the option to play again.​
+
+Turn-Based Logic: The game uses a robust turn-based system that cycles through players sequentially until a winner is determined.​
+
+3. Implementation Details
+Core Technologies
+Language: C
+
+Data Structures
+The core of this project relies on arrays to manage game information:​
+
+player_names[]: An array of strings to store the names of the players.
+
+player_positions[]: An integer array to track the current position of each player on the board.
+
+snakes[] and ladders[]: Two integer arrays used as maps to define the start and end points of snakes and ladders. The index of the array represents a square on the board, and the value stored at that index indicates the destination square. A value of 0 is used for squares that do not contain a snake or a ladder.​
+
+How to Play
+Run the executable file.
+
+Enter the number of players (between 2 and 4).
+
+Enter the names for each player when prompted.
+
+The game will begin with the first player.
+
+Press the ENTER key to roll the dice and take your turn.
+
+The game will automatically update player positions, handle encounters with snakes or ladders, and display the outcome of each turn.
+
+The game ends when one player reaches the 100th square.
+
+4. Learning Outcomes
+This project served as a practical application of the theoretical knowledge gained in our Data Structures class. It enhanced our skills in C programming, logical problem-solving, and the implementation of fundamental data structures to manage complex game states. The development process provided valuable hands-on experience in building a complete, interactive application from the ground up.
